@@ -1,0 +1,35 @@
+{
+  "title": "Performance Engineering — Study Guide",
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "title": "Measurement and machine models",
+      "path": "notes/chapter-01.md"
+    },
+    {
+      "id": "chapter-02",
+      "title": "Instruction-level parallelism",
+      "path": "notes/chapter-02.md"
+    },
+    {
+      "id": "chapter-03",
+      "title": "Cache locality and data layouts",
+      "path": "notes/chapter-03.md"
+    },
+    {
+      "id": "chapter-04",
+      "title": "Vector lanes and tail handling",
+      "path": "notes/chapter-04.md"
+    },
+    {
+      "id": "chapter-05",
+      "title": "Roofline reasoning and blocking",
+      "path": "notes/chapter-05.md"
+    },
+    {
+      "id": "edition-history",
+      "title": "Edition history and further study",
+      "path": "notes/edition-history.md"
+    }
+  ]
+}
