@@ -1,6 +1,423 @@
 {
-  "title": "Performance Engineering — Study Guide",
-  "chapters": [
+  "source": {
+    "url": "https://en.algorithmica.org/hpc/",
+    "snapshot": "2026-12-05",
+    "sourcePin": "ed1945c3d2de8548b1c744d3161eb668703db808"
+  },
+  "parts": [
+    {
+      "title": "Models, execution and measurement",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-01",
+              "number": 1,
+              "title": "Complexity Models",
+              "path": "chapters/ch-01.md",
+              "source": "https://en.algorithmica.org/hpc/complexity/",
+              "lessons": [
+                {
+                  "heading": "Modern machines: several limits",
+                  "source": "https://en.algorithmica.org/hpc/complexity/hardware/"
+                },
+                {
+                  "heading": "Language overhead and native kernels",
+                  "source": "https://en.algorithmica.org/hpc/complexity/languages/"
+                }
+              ]
+            },
+            {
+              "id": "ch-02",
+              "number": 2,
+              "title": "Computer Architecture",
+              "path": "chapters/ch-02.md",
+              "source": "https://en.algorithmica.org/hpc/architecture/",
+              "lessons": [
+                {
+                  "heading": "The ISA contract",
+                  "source": "https://en.algorithmica.org/hpc/architecture/isa/"
+                },
+                {
+                  "heading": "Assembly as data movement",
+                  "source": "https://en.algorithmica.org/hpc/architecture/assembly/"
+                },
+                {
+                  "heading": "Loop and branch structure",
+                  "source": "https://en.algorithmica.org/hpc/architecture/loops/"
+                },
+                {
+                  "heading": "Calls and recursion",
+                  "source": "https://en.algorithmica.org/hpc/architecture/functions/"
+                },
+                {
+                  "heading": "Branches with computed targets",
+                  "source": "https://en.algorithmica.org/hpc/architecture/indirect/"
+                },
+                {
+                  "heading": "Layout of hot code",
+                  "source": "https://en.algorithmica.org/hpc/architecture/layout/"
+                }
+              ]
+            },
+            {
+              "id": "ch-03",
+              "number": 3,
+              "title": "Instruction-Level Parallelism",
+              "path": "chapters/ch-03.md",
+              "source": "https://en.algorithmica.org/hpc/pipelining/",
+              "lessons": [
+                {
+                  "heading": "Data, control and structural hazards",
+                  "source": "https://en.algorithmica.org/hpc/pipelining/hazards/"
+                },
+                {
+                  "heading": "The cost of wrong speculation",
+                  "source": "https://en.algorithmica.org/hpc/pipelining/branching/"
+                },
+                {
+                  "heading": "Choosing branchless code",
+                  "source": "https://en.algorithmica.org/hpc/pipelining/branchless/"
+                },
+                {
+                  "heading": "Reading instruction performance tables",
+                  "source": "https://en.algorithmica.org/hpc/pipelining/tables/"
+                },
+                {
+                  "heading": "Throughput with independent work",
+                  "source": "https://en.algorithmica.org/hpc/pipelining/throughput/"
+                }
+              ]
+            },
+            {
+              "id": "ch-04",
+              "number": 4,
+              "title": "Compilation",
+              "path": "chapters/ch-04.md",
+              "source": "https://en.algorithmica.org/hpc/compilation/",
+              "lessons": [
+                {
+                  "heading": "Compilation stages",
+                  "source": "https://en.algorithmica.org/hpc/compilation/stages/"
+                },
+                {
+                  "heading": "Flags, target features and portability",
+                  "source": "https://en.algorithmica.org/hpc/compilation/flags/"
+                },
+                {
+                  "heading": "Specializing a hot case",
+                  "source": "https://en.algorithmica.org/hpc/compilation/situational/"
+                },
+                {
+                  "heading": "Make preconditions explicit",
+                  "source": "https://en.algorithmica.org/hpc/compilation/contracts/"
+                },
+                {
+                  "heading": "Trading work for a table",
+                  "source": "https://en.algorithmica.org/hpc/compilation/precalc/"
+                }
+              ]
+            },
+            {
+              "id": "ch-05",
+              "number": 5,
+              "title": "Profiling",
+              "path": "chapters/ch-05.md",
+              "source": "https://en.algorithmica.org/hpc/profiling/",
+              "lessons": [
+                {
+                  "heading": "Instrumentation and perturbation",
+                  "source": "https://en.algorithmica.org/hpc/profiling/instrumentation/"
+                },
+                {
+                  "heading": "Statistical sampling",
+                  "source": "https://en.algorithmica.org/hpc/profiling/events/"
+                },
+                {
+                  "heading": "Simulation as a controlled hypothesis",
+                  "source": "https://en.algorithmica.org/hpc/profiling/simulation/"
+                },
+                {
+                  "heading": "Static machine-code analysis",
+                  "source": "https://en.algorithmica.org/hpc/profiling/mca/"
+                },
+                {
+                  "heading": "Designing the benchmark",
+                  "source": "https://en.algorithmica.org/hpc/profiling/benchmarking/"
+                },
+                {
+                  "heading": "Getting reproducible results",
+                  "source": "https://en.algorithmica.org/hpc/profiling/noise/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Arithmetic and movement of data",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-06",
+              "number": 6,
+              "title": "Arithmetic",
+              "path": "chapters/ch-06.md",
+              "source": "https://en.algorithmica.org/hpc/arithmetic/",
+              "lessons": [
+                {
+                  "heading": "Floating values and precision",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/float/"
+                },
+                {
+                  "heading": "IEEE 754 edge cases",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/ieee-754/"
+                },
+                {
+                  "heading": "Rounding and cancellation",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/errors/"
+                },
+                {
+                  "heading": "Newton updates and stopping",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/newton/"
+                },
+                {
+                  "heading": "Inverse square root estimates",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/rsqrt/"
+                },
+                {
+                  "heading": "Fixed-width integers",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/integer/"
+                },
+                {
+                  "heading": "Integer division alternatives",
+                  "source": "https://en.algorithmica.org/hpc/arithmetic/division/"
+                }
+              ]
+            },
+            {
+              "id": "ch-07",
+              "number": 7,
+              "title": "Number Theory",
+              "path": "chapters/ch-07.md",
+              "source": "https://en.algorithmica.org/hpc/number-theory/",
+              "lessons": [
+                {
+                  "heading": "Working modulo a fixed number",
+                  "source": "https://en.algorithmica.org/hpc/number-theory/modular/"
+                },
+                {
+                  "heading": "Repeated squaring",
+                  "source": "https://en.algorithmica.org/hpc/number-theory/exponentiation/"
+                },
+                {
+                  "heading": "Bézout coefficients",
+                  "source": "https://en.algorithmica.org/hpc/number-theory/euclid-extended/"
+                },
+                {
+                  "heading": "Montgomery representation",
+                  "source": "https://en.algorithmica.org/hpc/number-theory/montgomery/"
+                }
+              ]
+            },
+            {
+              "id": "ch-08",
+              "number": 8,
+              "title": "External Memory",
+              "path": "chapters/ch-08.md",
+              "source": "https://en.algorithmica.org/hpc/external-memory/",
+              "lessons": [
+                {
+                  "heading": "Layers of memory",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/hierarchy/"
+                },
+                {
+                  "heading": "Virtual addresses and translations",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/virtual/"
+                },
+                {
+                  "heading": "The block-transfer abstraction",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/model/"
+                },
+                {
+                  "heading": "External merge passes",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/sorting/"
+                },
+                {
+                  "heading": "Ranking a linked list in batches",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/list-ranking/"
+                },
+                {
+                  "heading": "Eviction policy choices",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/policies/"
+                },
+                {
+                  "heading": "Recursion without a block-size parameter",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/oblivious/"
+                },
+                {
+                  "heading": "Spatial versus temporal reuse",
+                  "source": "https://en.algorithmica.org/hpc/external-memory/locality/"
+                }
+              ]
+            },
+            {
+              "id": "ch-09",
+              "number": 9,
+              "title": "RAM & CPU Caches",
+              "path": "chapters/ch-09.md",
+              "source": "https://en.algorithmica.org/hpc/cpu-cache/",
+              "lessons": [
+                {
+                  "heading": "Sustained transfer rate",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/bandwidth/"
+                },
+                {
+                  "heading": "Dependent-load latency",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/latency/"
+                },
+                {
+                  "heading": "Lines and useful bytes",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/cache-lines/"
+                },
+                {
+                  "heading": "Sharing and coherence",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/sharing/"
+                },
+                {
+                  "heading": "Overlapping outstanding misses",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/mlp/"
+                },
+                {
+                  "heading": "Getting ahead of demand",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/prefetching/"
+                },
+                {
+                  "heading": "Layout, alignment and padding",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/alignment/"
+                },
+                {
+                  "heading": "Replacing pointer-heavy layouts",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/pointers/"
+                },
+                {
+                  "heading": "Sets and conflicts",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/associativity/"
+                },
+                {
+                  "heading": "Page footprints",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/paging/"
+                },
+                {
+                  "heading": "Field-wise versus object-wise arrays",
+                  "source": "https://en.algorithmica.org/hpc/cpu-cache/aos-soa/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SIMD and case studies",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-10",
+              "number": 10,
+              "title": "SIMD Parallelism",
+              "path": "chapters/ch-10.md",
+              "source": "https://en.algorithmica.org/hpc/simd/",
+              "lessons": [
+                {
+                  "heading": "Vectors and intrinsics",
+                  "source": "https://en.algorithmica.org/hpc/simd/intrinsics/"
+                },
+                {
+                  "heading": "Loading and storing lanes",
+                  "source": "https://en.algorithmica.org/hpc/simd/moving/"
+                },
+                {
+                  "heading": "From lanes to a scalar",
+                  "source": "https://en.algorithmica.org/hpc/simd/reduction/"
+                },
+                {
+                  "heading": "Masks, blends and inactive elements",
+                  "source": "https://en.algorithmica.org/hpc/simd/masking/"
+                },
+                {
+                  "heading": "Moving values across lanes",
+                  "source": "https://en.algorithmica.org/hpc/simd/shuffling/"
+                },
+                {
+                  "heading": "Auto-vectorization and per-lane programs",
+                  "source": "https://en.algorithmica.org/hpc/simd/auto-vectorization/"
+                }
+              ]
+            },
+            {
+              "id": "ch-11",
+              "number": 11,
+              "title": "Algorithms Case Studies",
+              "path": "chapters/ch-11.md",
+              "source": "https://en.algorithmica.org/hpc/algorithms/",
+              "lessons": [
+                {
+                  "heading": "Binary greatest common divisor",
+                  "source": "https://en.algorithmica.org/hpc/algorithms/gcd/"
+                },
+                {
+                  "heading": "Factoring integers in practice",
+                  "source": "https://en.algorithmica.org/hpc/algorithms/factorization/"
+                },
+                {
+                  "heading": "Finding an index of a minimum",
+                  "source": "https://en.algorithmica.org/hpc/algorithms/argmin/"
+                },
+                {
+                  "heading": "Inclusive scan across lanes",
+                  "source": "https://en.algorithmica.org/hpc/algorithms/prefix/"
+                },
+                {
+                  "heading": "Matrix multiplication and data reuse",
+                  "source": "https://en.algorithmica.org/hpc/algorithms/matmul/"
+                }
+              ]
+            },
+            {
+              "id": "ch-12",
+              "number": 12,
+              "title": "Data Structures Case Studies",
+              "path": "chapters/ch-12.md",
+              "source": "https://en.algorithmica.org/hpc/data-structures/",
+              "lessons": [
+                {
+                  "heading": "Binary search variants",
+                  "source": "https://en.algorithmica.org/hpc/data-structures/binary-search/"
+                },
+                {
+                  "heading": "Static B-tree layouts",
+                  "source": "https://en.algorithmica.org/hpc/data-structures/s-tree/"
+                },
+                {
+                  "heading": "Dynamic ordered search trees",
+                  "source": "https://en.algorithmica.org/hpc/data-structures/b-tree/"
+                },
+                {
+                  "heading": "Contiguous segment-tree storage",
+                  "source": "https://en.algorithmica.org/hpc/data-structures/segment-trees/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
     {
       "id": "chapter-01",
       "title": "Measurement and machine models",

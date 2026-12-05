@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260" role="img" aria-labelledby="title desc">
+  <title id="title">Local inclusive scan plus carry</title>
+  <desc id="desc">In a chunk of four lanes, values 3, 2, 5, 1 produce local prefixes 3, 5, 10, 11. Add a carry of 9 from the previous chunk to get 12, 14, 19, 20. Carry out is 20.</desc>
+  <defs>
+    <g id="lanes"><rect width="360" height="36" rx="9"/><path d="M90 0v36M180 0v36M270 0v36" stroke="#6181a5"/></g>
+  </defs>
+  <rect width="680" height="260" rx="12" fill="#f1f5f9"/>
+  <use href="#lanes" x="234" y="46" fill="#cbe2fa"/><use href="#lanes" x="234" y="104" fill="#cbe2fa"/><use href="#lanes" x="234" y="162" fill="#bcebdc"/>
+  <g font-family="system-ui,sans-serif" fill="#17314b" font-size="18">
+    <text x="34" y="71">Input lanes</text><text x="34" y="129">Local prefixes</text><text x="34" y="187">After adding carry 9</text>
+    <g text-anchor="middle">
+      <text y="71"><tspan x="279">3</tspan><tspan x="369">2</tspan><tspan x="459">5</tspan><tspan x="549">1</tspan></text>
+      <text y="129"><tspan x="279">3</tspan><tspan x="369">5</tspan><tspan x="459">10</tspan><tspan x="549">11</tspan></text>
+      <text y="187"><tspan x="279">12</tspan><tspan x="369">14</tspan><tspan x="459">19</tspan><tspan x="549">20</tspan></text>
+      <text x="549" y="232" font-size="16">Carry out: 20</text>
+    </g>
+  </g>
+</svg>

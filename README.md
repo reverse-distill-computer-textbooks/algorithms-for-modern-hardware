@@ -1,24 +1,9 @@
-# Algorithms for Modern Hardware — Sergey Slotin (living online draft)
+# Algorithms for Modern Hardware: Part I study guide
 
-Independent, original study guide for upper-level computer science students. This is a **starter companion**, not a complete chapter-by-chapter replacement for the source book.
+[Read the study guide](https://reverse-distill-computer-textbooks.github.io/algorithms-for-modern-hardware/) · [Sergey Slotin’s original](https://en.algorithmica.org/hpc/)
 
-## Read online
+Original notes for the **12 chapter groups and 69 linked subsections** in the English Performance Engineering sidebar, checked on 2026-12-05. The live sidebar, not the longer planned table of contents, defines coverage. [Pinned source index](https://github.com/algorithmica-org/algorithmica/blob/ed1945c3d2de8548b1c744d3161eb668703db808/content/english/hpc/_index.md) · [Author’s example code snapshot](https://github.com/sslotin/amh-code/tree/38cc9c59f1e472c4026a5c4dcae7627613504e64).
 
-https://reverse-distill-computer-textbooks.github.io/algorithms-for-modern-hardware/ (requires GitHub Pages to be enabled).
+Each chapter has original explanations, individual upstream links, an exam question and a [runnable lab in both Python and Rust](labs/README.md). Start with CPU cache conflicts and then follow Chapter 11’s prefix sum from software lane models to optional native AVX2. This is an independent companion, not the original book; repository MIT licensing applies to this guide and its own code, not the linked materials.
 
-Open Settings → Pages → Deploy from a branch → main / (root) → Save. If Pages is already enabled, no change is required. To run locally: `python3 -m http.server 8000` and visit http://localhost:8000. The reader uses CDN-hosted Markdown rendering, sanitization and syntax highlighting; internet access is needed for these libraries. Search matches words across all chapter text; chapter links are shareable.
-
-## Study approach
-
-Read the concept, why/when and tradeoffs; run the original examples; answer the exam question before reading its solution. Python examples use Python 3.10+; C++ examples are snippets for C++17 or CUDA where indicated, not standalone executables. Examples have not been executed as part of this commit. Check the official reference for the book's chapter sequence and fuller coverage.
-
-- [Measurement and machine models](notes/chapter-01.md)
-- [Instruction-level parallelism](notes/chapter-02.md)
-- [Cache locality and data layouts](notes/chapter-03.md)
-- [Vector lanes and tail handling](notes/chapter-04.md)
-- [Roofline reasoning and blocking](notes/chapter-05.md)
-- [Edition history and further study](notes/edition-history.md)
-
-## Reference
-
-[Official book or author page](https://en.algorithmica.org/hpc/). The guide uses its own instructional organization, examples and wording. No book text or illustrations are reproduced. Existing repository license retained.
+The reader sidebar and index use one manifest. All earlier topic modules, edition history and bookmark hashes are preserved. For a local preview run `python3 -m http.server 8000` and open http://localhost:8000; Markdown and highlighting use pinned CDN libraries.

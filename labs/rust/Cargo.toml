@@ -1,0 +1,4 @@
+[package]
+name = "modern-hardware-labs"
+version = "0.1.0"
+edition = "2021"
